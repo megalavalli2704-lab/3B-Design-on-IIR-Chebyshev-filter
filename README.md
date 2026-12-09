@@ -48,17 +48,19 @@ PC installed with SCILAB.
     title(' Frequency Response of Chebyshev IIR LPF');
 
 # CALCULATION:
-<img width="1600" height="1257" alt="25a5662b-29b3-4230-b2fa-8ecd6935462d" src="https://github.com/user-attachments/assets/8de67d46-6c68-46c5-a3dc-b900a25191c7" />
-<img width="1036" height="1525" alt="2509f3fc-380e-4a18-9111-52f193d1fe27" src="https://github.com/user-attachments/assets/60c6c260-450e-4612-9db2-54c3fa267adf" />
-<img width="924" height="1599" alt="8be4fe2d-9afd-40f0-807a-63e806d04b51" src="https://github.com/user-attachments/assets/66ebfdc2-c679-42e0-9ab3-5e3090e82dad" />
-<img width="942" height="1563" alt="2d63fa13-9afa-4ed8-b131-c612f04e8510" src="https://github.com/user-attachments/assets/ac885da8-ec4b-48fc-a830-e1fdebca70f6" />
-<img width="899" height="1599" alt="233d52d4-6d69-4ce8-9e91-b234c0606abe" src="https://github.com/user-attachments/assets/1ce06f1d-12dc-45a2-807c-1d8fa592b098" />
-<img width="1600" height="857" alt="e1b420c0-7fea-4dac-9b99-7d463120ad49" src="https://github.com/user-attachments/assets/b9e52942-ff58-4526-9b9c-70f595abfdfb" />
+<img width="864" height="1523" alt="WhatsApp Image 2026-12-08 at 9 42 30 PM" src="https://github.com/user-attachments/assets/f5825f39-6879-4897-8da6-9a85e97d0f25" />
 
+<img width="837" height="1436" alt="WhatsApp Image 2026-12-08 at 9 42 31 PM" src="https://github.com/user-attachments/assets/cd17574f-dcd2-4f2f-8873-740ba4d01626" />
+<img width="864" height="1492" alt="WhatsApp Image 2026-12-08 at 9 42 32 PM" src="https://github.com/user-attachments/assets/e65b4da9-bab7-4a51-a646-5324c59e56a2" />
 
+<img width="864" height="1389" alt="WhatsApp Image 2026-12-08 at 9 42 32 PM (1)" src="https://github.com/user-attachments/assets/49b923eb-5905-47c4-9d71-61444c041b01" />
+<img width="864" height="1585" alt="WhatsApp Image 2026-12-08 at 9 42 33 PM" src="https://github.com/user-attachments/assets/32341cfe-8cf9-4297-ba36-b3d45251435e" />
+
+<img width="864" height="1585" alt="WhatsApp Image 2026-12-08 at 9 42 33 PM" src="https://github.com/user-attachments/assets/f01d17ff-0187-4f2d-bf16-0cd6b29424b6" />
 
 # OUTPUT: 
-<img width="1599" height="841" alt="53e62bc7-883e-4e35-bee0-a99e4142dd7e" src="https://github.com/user-attachments/assets/7ddde594-7f1d-4341-bd11-ebf1bb679733" />
+
+<img width="864" height="1543" alt="WhatsApp Image 2026-12-08 at 9 42 34 PM" src="https://github.com/user-attachments/assets/3db7306a-b2b1-441a-ae3c-6833ee40d10b" />
 
 
 # RESULT: 
